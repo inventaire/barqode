@@ -63,7 +63,7 @@
 		}
 	],
 	"dependencies": {
-		"barcode-detector": "^3.0.8",
+		"barcode-detector": "^3.2.5",
 		"runed": "^0.16.1",
 		"webrtc-adapter": "^9.0.1"
 	}
